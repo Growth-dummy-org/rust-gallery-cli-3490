@@ -1,0 +1,6 @@
+[package]
+name = "rust-gallery-cli-3490"
+version = "0.1.2"
+edition = "2021"
+
+[dependencies]
